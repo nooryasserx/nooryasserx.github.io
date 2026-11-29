@@ -1,0 +1,7 @@
+# Noor Yasser El-Nahhal
+
+> Senior backend and AI engineer in Cairo, Egypt, with 6+ years in PHP, TypeScript and Python, multi-tenant SaaS, cloud and RAG systems. Source: CV dated Nov 2026.
+
+- [Profile and CV](https://nooryasserx.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/nooryasserx)
+- [GitHub](https://github.com/nooryasserx)
